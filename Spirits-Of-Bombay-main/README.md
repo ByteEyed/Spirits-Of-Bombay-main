@@ -1,6 +1,7 @@
-# Welcome to your Lovable project
+# Welcome to my Lovable project
 
 ## Project info
+Community Engagement Project built in collaboration with Sarthak Utekar, Shubham Surve, Bhushan Landge, Saad Kondvilkar as per the NEP syllabus for 2nd Year in BSc Data Science.
 
 **URL**: https://lovable.dev/projects/4e3ec110-4323-4b64-95b7-85cf9c8425b2
 
